@@ -1,0 +1,30 @@
+Exposure Triangle Simulator — verifica del 10 dicembre 2026
+
+SUPERATO
+- Sintassi JavaScript controllata con Node.
+- Tutte le 490 combinazioni (10 tempi × 7 diaframmi × 7 ISO) confrontate
+  con il rapporto t / N² × ISO usando valori ideali a stop interi.
+- Riferimento: 1/250 s, f/4, ISO 400 = 0 Stops, 100%.
+- Compensazione verificata per ogni tempo e ogni alternativa disponibile.
+- Alternative fuori intervallo rilevate dal modello.
+- Sito caricato nel browser dalla sottocartella /exposure-triangle-simulator/.
+- Tutti e tre gli slider azionati con tastiera nel browser.
+- Esempio verificato: 1/1000 s = −2 Stops, 25%; alternativa A f/2 e
+  alternativa B ISO 1600 riportano entrambe a 0 Stops e 100%.
+- Estremi verificati nel browser: −10 Stops e +11 Stops.
+- Reset verificato dopo cambiamenti ed estremi.
+- Vista chiara/scura e ingresso/uscita dalla modalità presentazione.
+- Layout mobile a 390 × 844: una colonna, nessun overflow orizzontale.
+- Layout presentazione 1280 × 720: scena, esposimetro, tre slider e reset
+  interamente visibili. Anteprima salvata separatamente dallo ZIP.
+- Nessun errore o avviso rilevato nei log del browser durante i controlli.
+- Riferimenti locali e integrità del pacchetto ZIP verificati al confezionamento.
+
+LIMITI
+- Ricostruzione da testo e screenshot, non recupero del codice originale.
+- La resa fotografica è schematica, non fisicamente esatta.
+- Il browser usato non ha attivato il fullscreen nativo: verificato il fallback
+  in vista compatta, non il fullscreen nativo in ogni browser.
+- Non pubblicato nel repository dell'utente; il repository non è stato modificato.
+- Non verificato dentro PowerPoint / Web Viewer 2.0 o su GitHub Pages live.
+  Queste verifiche richiedono la pubblicazione e l'apertura nell'add-in.

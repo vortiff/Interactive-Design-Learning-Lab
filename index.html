@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interaktiver Simulator für Belichtungszeit, Blende und ISO. Das Belichtungsdreieck und die Kompensation in Stops verstehen.">
+  <meta name="theme-color" content="#E58A2C">
+  <title>Belichtungsdreieck · Interactive Design Learning Lab</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./exposure.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+<main class="lab" id="lab">
+  <header>
+    <div><p class="eyebrow">Fototechnik · Interaktives Lernwerkzeug</p><h1>Das Belichtungsdreieck <span>in der Praxis</span></h1></div>
+    <div class="toolbar"><button id="theme" type="button" aria-pressed="false">Dunkle Ansicht</button><button id="present" type="button" aria-pressed="false">Präsentation</button></div>
+  </header>
+  <p class="intro">Verändere einen Parameter. Beobachte die Bildwirkung. Gleiche die Helligkeit wieder aus.</p>
+  <div class="simulator">
+    <section class="preview" aria-label="Bildsimulation">
+      <figure><canvas id="scene" width="1000" height="500" role="img" aria-label="Schematischer Radfahrer vor einer Häuserzeile. Die Regler verändern Helligkeit, Bewegungsunschärfe, Hintergrundschärfe und Rauschen."></canvas><figcaption><span>Schematische Simulation der Bildwirkung</span><span id="scene-status">Referenzhelligkeit</span></figcaption></figure>
+      <div class="meter-panel" aria-live="polite" aria-atomic="true">
+        <div class="meter-heading"><div><p class="eyebrow">Relative Bildhelligkeit</p><strong id="total">0 Stops</strong></div><div class="ratio"><strong id="ratio">100 %</strong><span>zur Referenz</span></div></div>
+        <div class="meter" aria-hidden="true"><div class="meter-zero"></div><div id="needle"></div></div>
+        <div class="meter-labels" aria-hidden="true"><span>−3</span><span>−2</span><span>−1</span><span>0</span><span>+1</span><span>+2</span><span>+3</span></div>
+        <p id="exposure-status" class="status">Gleiche Helligkeit wie die Referenz.</p>
+      </div>
+    </section>
+    <section class="controls" aria-label="Kameraeinstellungen">
+      <div class="reference">Referenz <strong>1/250 s · f/4 · ISO 400</strong></div>
+      <div class="control"><div class="control-title"><label for="shutter">Belichtungszeit</label><span id="shutter-stop" class="stop">0 Stops</span></div><output for="shutter" id="shutter-value">1/250 s</output><input id="shutter" type="range" min="0" max="9" value="5" step="1" aria-describedby="shutter-hint"><div class="ends"><span>1/8 s</span><span>1/4000 s</span></div><p id="shutter-hint">Längere Zeit: mehr Licht, mehr Bewegungsunschärfe.</p></div>
+      <div class="control"><div class="control-title"><label for="aperture">Blende</label><span id="aperture-stop" class="stop">0 Stops</span></div><output for="aperture" id="aperture-value">f/4</output><input id="aperture" type="range" min="0" max="6" value="2" step="1" aria-describedby="aperture-hint"><div class="ends"><span>f/2</span><span>f/16</span></div><p id="aperture-hint">Kleinere Blendenzahl: mehr Licht, geringere Schärfentiefe.</p></div>
+      <div class="control"><div class="control-title"><label for="iso">ISO</label><span id="iso-stop" class="stop">0 Stops</span></div><output for="iso" id="iso-value">400</output><input id="iso" type="range" min="0" max="6" value="2" step="1" aria-describedby="iso-hint"><div class="ends"><span>100</span><span>6400</span></div><p id="iso-hint">Höhere ISO: hellere Wiedergabe, Rauschen kann stärker sichtbar werden.</p></div>
+      <button id="reset" class="primary" type="button">Zurücksetzen</button>
+    </section>
+  </div>
+  <section class="learning" aria-labelledby="stops-heading">
+    <div><p class="eyebrow">Das Prinzip der Stops</p><h2 id="stops-heading">Eine Stufe. Faktor zwei.</h2><p>+1 Stop verdoppelt, −1 Stop halbiert die relative Bildhelligkeit. Zeit und Blende verändern die Lichtmenge am Sensor. ISO verändert die Signalverarbeitung und Wiedergabe, nicht die einfallende Lichtmenge.</p></div>
+    <div class="calculation" aria-live="polite"><div class="terms"><span>Zeit<strong id="time-term">0</strong></span><b>+</b><span>Blende<strong id="aperture-term">0</strong></span><b>+</b><span>ISO<strong id="iso-term">0</strong></span><b>=</b><span>Stops<strong id="sum-term">0</strong></span></div><p>Gleiche Bildhelligkeit bedeutet nicht gleiche Bildwirkung.</p></div>
+  </section>
+  <details id="compensation"><summary>Belichtungszeit ausgleichen: zwei Alternativen</summary><p>Wähle die Zeit oben. Beide Vorschläge stellen die Referenzhelligkeit wieder her. Jede Alternative gilt für sich.</p><div class="alternatives"><div><h3>A · Mit der Blende</h3><p>ISO bleibt bei 400.</p><strong id="alternative-a"></strong><button id="apply-a" type="button">Alternative A anwenden</button></div><div><h3>B · Mit ISO</h3><p>Blende bleibt bei f/4.</p><strong id="alternative-b"></strong><button id="apply-b" type="button">Alternative B anwenden</button></div></div></details>
+  <footer><p>Vereinfachtes didaktisches Modell: Schärfe, Bewegung, Helligkeit und Rauschen werden schematisch dargestellt. Die Regler verwenden volle Stops; Kamerawerte sind gerundet. Die Skala zeigt −3 bis +3, der Zahlenwert auch größere Abweichungen.</p><p>Interactive Design Learning Lab · Entwickelt mithilfe von ChatGPT (OpenAI, 2026).</p></footer>
+  <noscript>Bitte aktiviere JavaScript, um den Simulator zu verwenden.</noscript>
+</main>
+</body>
+</html>
