@@ -1,92 +1,184 @@
 # Interactive Design Learning Lab
 
-### Explore. Experiment. Understand. Create.
+> Explore. Experiment. Understand. Create.
 
-An evolving collection of interactive educational tools designed to bridge the gap between theoretical knowledge and practical experimentation in design, visual communication and digital media.
+![Project](https://img.shields.io/badge/Project-Educational-E58A2C)
+![Status](https://img.shields.io/badge/Status-In%20Development-green)
+![Access](https://img.shields.io/badge/Access-Free-blue)
+![Technology](https://img.shields.io/badge/Technology-Web-lightgrey)
+![Education](https://img.shields.io/badge/Focus-Higher%20Education-E58A2C)
 
-## 01 // Vision
+## About
 
-The Interactive Design Learning Lab explores how interactive digital experiences can support teaching and learning in higher education.
+The **Interactive Design Learning Lab (IDLL)** is an evolving
+collection of interactive educational tools designed to bridge
+the gap between theoretical knowledge and practical
+experimentation.
 
-Rather than approaching theoretical concepts through passive consumption alone, the project encourages students to actively explore relationships, manipulate parameters, observe consequences and develop their own understanding through experimentation.
+The project explores how interaction design, visual
+communication and digital technologies can enhance learning
+experiences in higher education.
 
-**Understanding through interaction. Learning through experimentation.**
+**Understanding through interaction.
+Learning through experimentation.**
 
-## 02 // Didactic Approach
+## Interactive Learning Tools
 
-The project combines principles from design education, interaction design and experiential learning:
+### Available Tools
 
-- Learning by Doing
-- Exploratory Learning
-- Visual and Interactive Knowledge Transfer
-- Practice-oriented Experimentation
-- Self-directed Learning
-- Iterative Development and Evaluation
+| Learning Tool | Description | Access |
+| --- | --- | --- |
+| Exposure Triangle Simulator | Explore shutter speed, aperture, ISO and exposure compensation in stops. | [Launch Simulator](https://vortiff.github.io/Interactive-Design-Learning-Lab/exposure-triangle-simulator/) · [Documentation](./exposure-triangle-simulator/README.md) |
 
-The tools are designed to complement academic teaching, support classroom demonstrations and encourage independent exploration beyond the classroom.
+All published learning tools are freely accessible directly
+through a web browser.
 
-## 03 // Areas of Exploration
+No installation is required for the currently available simulator.
 
-The Learning Lab is intended to grow across multiple disciplines:
+## Key Features
 
-- Photography & Video
-- Visual Communication
-- Typography & Graphic Design
-- User Experience & Interaction Design
-- Animation & Motion Design
-- Digital Media & Emerging Technologies
+- Interactive and exploratory learning
+- Real-time visual feedback
+- Browser-based simulations
+- Practice-oriented knowledge transfer
+- Responsive interfaces
+- Light and dark appearance
+- Classroom presentation mode
+- Independent learning and experimentation
 
-## 04 // Interactive Learning Tools
+Features may vary between individual learning tools.
 
-### Available
+## Didactic Approach
 
-| Learning Tool | Subject | Access |
-|---|---|---|
-| Exposure Triangle Simulator | Photography & Video | [Launch Simulator](https://vortiff.github.io/Interactive-Design-Learning-Lab/exposure-triangle-simulator/) · [Documentation](./exposure-triangle-simulator/) |
+The Interactive Design Learning Lab is based on the principles
+of experiential learning and interaction design.
 
-### Future Explorations
+- **Learning by Doing**  
+  Develop knowledge through practical experimentation.
 
-- Motion & Shutter Lab
-- Aperture & Depth of Field Lab
-- ISO & Image Noise Lab
-- Light & Color Lab
-- Composition & Framing Lab
+- **Exploratory Learning**  
+  Discover relationships through active interaction.
 
-The collection will evolve continuously based on educational needs, classroom experience and student feedback.
+- **Visual Knowledge Transfer**  
+  Make complex theoretical concepts visually accessible.
 
-## 05 // Author & Academic Context
+- **Self-directed Learning**  
+  Encourage independent exploration beyond the classroom.
 
-**Icaro Orengo**  
-Designer & Lecturer at IU International University of Applied Sciences.
+- **Iterative Development**  
+  Improve learning experiences through observation,
+  evaluation and student feedback.
 
-Concept · Didactics · Design · Development
+## Areas of Exploration
 
-The project emerges from the intersection of professional design practice, academic teaching and the exploration of interactive digital learning environments.
+The project is conceived as a multidisciplinary learning
+environment covering different fields of design and digital media.
 
-The learning tools are conceived and developed by Icaro Orengo, with AI-assisted development support, including ChatGPT (OpenAI).
+| Discipline | Topics |
+| --- | --- |
+| Photography & Video | Exposure, optics, motion, light and color |
+| Graphic Design | Typography, composition and visual systems |
+| Visual Communication | Perception, semiotics and image interpretation |
+| UX & Interaction Design | Usability, interaction and prototyping |
+| Animation & Motion Design | Timing, movement and visual dynamics |
+| Creative Technologies | Creative coding, AI and emerging media |
 
-## 06 // Contact & Collaboration
+## Roadmap
 
-Feedback, suggestions, academic exchange and interdisciplinary collaborations are welcome.
+### Platform
 
-For further information, educational applications or collaboration opportunities, feel free to get in touch.
+- [ ] Central Learning Lab homepage
+- [ ] Interactive tool catalogue
+- [ ] Knowledge challenges
+- [ ] Student feedback integration
+- [ ] Multilingual learning interfaces
+- [ ] Additional design disciplines
 
-- **Academic Email:** [icaro.orengo@iu.org](mailto:icaro.orengo@iu.org)
-- **Portfolio:** [icaroorengo-portfolio.webflow.io](https://icaroorengo-portfolio.webflow.io)
-- **GitHub:** [vortiff](https://github.com/vortiff)
+The roadmap represents potential future developments.
+New tools will be introduced according to educational needs,
+classroom experience and student feedback.
 
-## 07 // Usage & Licensing
+## Technologies
 
-The Interactive Design Learning Lab provides freely accessible educational tools for experimentation and learning.
+The currently available learning tools are developed using
+browser-based technologies.
 
-No general open-source license has currently been granted. Applicable intellectual property rights and third-party rights remain unaffected.
+- HTML5
+- CSS3
+- JavaScript
+- Canvas API
+- GitHub Pages
 
-For reproduction, adaptation, redistribution or institutional integration, please contact the project author.
+Individual projects may introduce additional technologies
+depending on their educational and functional requirements.
 
-The academic affiliation identifies the author's professional context and does not imply official institutional endorsement.
+## Repository Structure
+
+    Interactive-Design-Learning-Lab/
+    |
+    |-- README.md
+    |
+    |-- exposure-triangle-simulator/
+        |-- README.md
+        |-- index.html
+        |-- styles.css
+        |-- app.js
+        |-- exposure.js
+        |-- assets/
+
+Each learning tool is organized as an independent project
+with its own documentation, resources and implementation.
+
+## Author
+
+**Icaro Orengo**
+
+Designer & Lecturer  
+IU International University of Applied Sciences
+
+*Concept · Didactics · Design · Development*
+
+The Interactive Design Learning Lab emerges from the
+intersection of professional design practice, academic
+teaching and interactive digital learning experiences.
+
+The project is conceived and developed by Icaro Orengo,
+with AI-assisted development support, including
+ChatGPT (OpenAI).
+
+## Contact & Collaboration
+
+Feedback, academic exchange and interdisciplinary
+collaborations are welcome.
+
+For further information, educational applications,
+suggestions or collaboration opportunities, feel free
+to get in touch.
+
+[![Email](https://img.shields.io/badge/Email-Academic%20Contact-E58A2C?style=flat-square&logo=gmail&logoColor=white)](mailto:icaro.orengo@iu.org)
+[![Portfolio](https://img.shields.io/badge/Website-Portfolio-E58A2C?style=flat-square&logo=webflow&logoColor=white)](https://icaroorengo-portfolio.webflow.io)
+[![GitHub](https://img.shields.io/badge/GitHub-vortiff-24292e?style=flat-square&logo=github)](https://github.com/vortiff)
+
+**Academic Email:** icaro.orengo@iu.org
+
+## Usage & Licensing
+
+The Interactive Design Learning Lab provides freely accessible
+educational tools for experimentation and learning.
+
+No general open-source license has currently been granted.
+Applicable intellectual property rights and third-party
+rights remain unaffected.
+
+For reproduction, adaptation, redistribution or institutional
+integration beyond the permissions already granted by law,
+please contact the project author.
+
+The academic affiliation identifies the author's professional
+context and does not imply official institutional endorsement.
 
 ---
 
 **Interactive Design Learning Lab · 2026**
 
-Designed for curiosity. Developed for learning.
+*Designed for curiosity. Developed for learning.*
