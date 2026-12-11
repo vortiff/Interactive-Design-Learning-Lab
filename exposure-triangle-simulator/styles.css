@@ -5,3 +5,16 @@
 @media(max-width:640px){.lab{padding:20px 16px}.simulator,.learning,.alternatives{grid-template-columns:1fr}.learning{gap:20px}.toolbar{flex-wrap:wrap}figcaption{display:block}#scene-status{display:block;text-align:left}.meter-heading strong{font-size:1.7rem}.ratio strong{font-size:1.3rem}.intro{font-size:.95rem}.control{padding:18px 0}}
 @media(min-width:850px){.presentation .control p,.lab:fullscreen .control p{display:none}.presentation .control,.lab:fullscreen .control{padding:10px 0}.presentation .reference,.lab:fullscreen .reference{padding-bottom:10px}.presentation .controls,.lab:fullscreen .controls{padding:16px 20px}.presentation .meter-panel,.lab:fullscreen .meter-panel{padding:14px 20px;margin-top:12px}.presentation .meter-heading strong,.lab:fullscreen .meter-heading strong{font-size:1.5rem}.presentation .meter,.lab:fullscreen .meter{margin-top:16px}.presentation .status,.lab:fullscreen .status{display:none}.presentation .meter-labels,.lab:fullscreen .meter-labels{margin-top:8px}.presentation h1,.lab:fullscreen h1{font-size:clamp(1.7rem,2.7vw,2.4rem)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Interactive Design Learning Lab · reusable footer */
+.lab-footer{margin-top:32px;font-size:.875rem;line-height:1.55}
+.lab-footer p{margin:0}
+.lab-footer .lab-footer-note{font-size:.75rem;line-height:1.5;margin:0 0 16px;color:var(--muted)}
+.lab-footer-card{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:24px 28px}
+.lab-footer .eyebrow{margin-bottom:10px}
+.lab-footer .lab-footer-name{font-size:1.45rem;font-weight:650;letter-spacing:-.025em;line-height:1.25;color:var(--text);margin-bottom:5px}
+.lab-footer .lab-footer-role{font-weight:500;color:var(--text)}
+.lab-footer .lab-footer-affiliation{margin-top:4px;color:var(--muted)}
+.lab-footer-meta{border-top:1px solid var(--line);margin-top:18px;padding-top:14px;font-size:.8rem;color:var(--muted)}
+.lab-footer-meta p+p{margin-top:10px}
+@media(max-width:640px){.lab-footer-card{padding:20px 16px}.lab-footer{margin-top:24px}}
