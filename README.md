@@ -29,11 +29,12 @@ Learning through experimentation.**
 | Learning Tool | Description | Access |
 | --- | --- | --- |
 | Exposure Triangle Simulator | Explore shutter speed, aperture, ISO and exposure compensation in stops. | [Launch Simulator](https://vortiff.github.io/Interactive-Design-Learning-Lab/exposure-triangle-simulator/) · [Documentation](./exposure-triangle-simulator/README.md) |
+| Focus & Depth of Field Lab | Explore focus, depth of field and perspective through synchronized photographic and spatial views, guided scenarios and a short challenge. | [Launch Simulator](https://vortiff.github.io/Interactive-Design-Learning-Lab/depth-of-field-simulator/) · [Documentation](./depth-of-field-simulator/README.md) |
 
 All published learning tools are freely accessible directly
 through a web browser.
 
-No installation is required for the currently available simulator.
+No installation is required for the currently available simulators.
 
 ## Key Features
 
@@ -119,12 +120,24 @@ depending on their educational and functional requirements.
     |-- README.md
     |
     |-- exposure-triangle-simulator/
+    |   |-- README.md
+    |   |-- index.html
+    |   |-- styles.css
+    |   |-- app.js
+    |   |-- exposure.js
+    |   |-- assets/
+    |
+    |-- depth-of-field-simulator/
         |-- README.md
         |-- index.html
         |-- styles.css
         |-- app.js
-        |-- exposure.js
+        |-- optics.js
         |-- assets/
+        |-- tests/
+        |-- TESTS.md
+        |-- ASSETS.md
+        |-- preview.jpg
 
 Each learning tool is organized as an independent project
 with its own documentation, resources and implementation.
